@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0404-sum-of-left-leaves](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [1254-number-of-closed-islands](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [2685-count-the-number-of-complete-components](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/0301-remove-invalid-parentheses) |
+| [0404-sum-of-left-leaves](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [1254-number-of-closed-islands](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [2685-count-the-number-of-complete-components](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
@@ -532,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0404-sum-of-left-leaves](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Search Tree
@@ -541,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0404-sum-of-left-leaves](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
