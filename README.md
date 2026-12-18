@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1002-find-common-characters](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1002-find-common-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
+| [1037-valid-boomerang](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1046-last-stone-weight) |
 | [1140-stone-game-ii](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1140-stone-game-ii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/0877-stone-game) |
 | [0976-largest-perimeter-triangle](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/0976-largest-perimeter-triangle) |
+| [1037-valid-boomerang](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1037-valid-boomerang) |
 | [1140-stone-game-ii](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1140-stone-game-ii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -501,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/0836-rectangle-overlap) |
+| [1037-valid-boomerang](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1037-valid-boomerang) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/guravsamruddhi2006-maker/LeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
 ## Bracket Sequences
 |  |
